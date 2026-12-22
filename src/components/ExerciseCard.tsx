@@ -163,21 +163,21 @@ export function ExerciseCard({
                 </button>
               )}
               <h3 className="font-semibold text-zinc-100">{exercise.name}</h3>
-              <a
-                href={`https://www.google.com/search?q=${encodeURIComponent(exercise.name + " exercise form")}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-zinc-500 hover:text-zinc-300 transition-colors"
+              <button
+                onClick={() => setSwapping(true)}
+                className="shrink-0 flex items-center gap-1 text-xs text-zinc-400 hover:text-zinc-200 transition-colors"
               >
-                <Search size={13} />
-              </a>
+                <RefreshCw size={12} /> Swap
+              </button>
             </div>
-            <button
-              onClick={() => setSwapping(true)}
-              className="flex items-center gap-1 text-xs text-zinc-400 hover:text-zinc-200 transition-colors"
+            <a
+              href={`https://www.google.com/search?q=${encodeURIComponent(exercise.name + " exercise form")}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="shrink-0 ml-2 text-zinc-500 hover:text-zinc-300 transition-colors"
             >
-              <RefreshCw size={12} /> Swap
-            </button>
+              <Search size={13} />
+            </a>
           </div>
         )}
 
