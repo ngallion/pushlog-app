@@ -163,6 +163,14 @@ export function ExerciseCard({
                 </button>
               )}
               <h3 className="font-semibold text-zinc-100">{exercise.name}</h3>
+            </div>
+            <div className="flex items-center gap-3 shrink-0 ml-2">
+              <button
+                onClick={() => setSwapping(true)}
+                className="flex items-center gap-1 text-xs text-zinc-400 hover:text-zinc-200 transition-colors"
+              >
+                <RefreshCw size={12} /> Swap
+              </button>
               <a
                 href={`https://www.google.com/search?q=${encodeURIComponent(exercise.name + " exercise form")}`}
                 target="_blank"
@@ -172,12 +180,6 @@ export function ExerciseCard({
                 <Search size={13} />
               </a>
             </div>
-            <button
-              onClick={() => setSwapping(true)}
-              className="flex items-center gap-1 text-xs text-zinc-400 hover:text-zinc-200 transition-colors"
-            >
-              <RefreshCw size={12} /> Swap
-            </button>
           </div>
         )}
 
